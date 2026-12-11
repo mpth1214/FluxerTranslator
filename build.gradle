@@ -1,0 +1,4 @@
+// 顶层构建文件。Android Gradle Plugin 版本可按本地 Android Studio 调整。
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}
